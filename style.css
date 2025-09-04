@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oxanium", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.abel-regular {
+  font-family: "Oxanium", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.subheading-font {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+.page__background {
+    background-color: #140C1F;
+}
+
+.button-main {
+    background-color: #AD1AAF;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+
+.button-main:hover {
+    background-color: #8b1ccc;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 0, 255, 0.9);
+}
+
+.button-main:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 10px rgba(160, 32, 240, 0.6);
+}
+
+
+.background-milkyway {
+    background-image: url(project-images/Milky\ Way.png);
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+    position: relative;
+    bottom: 200px;
+    z-index: 0;
+}

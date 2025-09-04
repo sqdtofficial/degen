@@ -1,0 +1,77 @@
+.our-collection {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: center;
+    align-items: center;
+}
+.our-collection__heading {
+     display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.our-collection__heading h1 {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: center;
+    font-size: 100px;
+    color: white;
+}
+
+.our-collection__examples {
+    display: flex;
+    max-height: 545px;
+    position: relative;
+    margin-bottom: 300px;
+}
+
+.our-collection__examples-three {
+    position: relative;
+    top: 40px;
+    left: 110px;
+    z-index: 2;
+}
+
+.our-collection__examples-four {
+    position: relative;
+    z-index: 3
+}
+
+.our-collection__examples-five {
+    position: relative;
+    top: 40px;
+    left: -110px;
+    z-index: 2;
+}
+
+.our-collection__examples-two {
+    position: relative;
+    top: 82px;
+    left: 230px;
+    z-index: 1;
+}
+
+.our-collection__examples-six {
+    position: relative;
+    top: 82px;
+    left: -230px;
+    z-index: 1;
+}
+
+.our-collection__examples-one {
+    position: relative;
+    top: 122px;
+    left: 350px;
+    z-index: 0;
+}
+
+.our-collection__examples-seven {
+    position: relative;
+    top: 122px;
+    left: -350px;
+    z-index: 0;
+}

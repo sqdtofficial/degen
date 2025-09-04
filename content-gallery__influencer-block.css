@@ -1,0 +1,76 @@
+.content-gallery__influencer-block {
+    display: flex;
+    flex-direction: column;
+    width: 390px;
+    height: 390px;
+    backdrop-filter: blur(35.83000183105469px);
+    background: linear-gradient(136deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+    border-radius: 15px;
+    position: relative;
+    margin-right: 30px;
+}
+
+.content-gallery__influencer-block-padding {
+    padding: 32px 25px 32px 25px;
+    position:relative;
+}
+
+.content-gallery__influencer-block__images {
+    display: flex;
+    position: relative;
+}
+
+.content-gallery__influencer-block__images-one {
+    width: 185px;
+    height: 190px;
+    margin-right: 15px;
+}
+
+.content-gallery__influencer-block__images-two {
+    width: 135px;
+    height: 190px;
+}
+
+.content-gallery__influencer-block__credentials {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    color:white;
+}
+
+.influencer-span {
+    display: flex;
+    flex-direction: column;
+}
+
+.influencer-spanone {
+    font-size: 20px;
+}
+
+.influencer-spantwo {
+    font-size: 16px;
+}
+
+
+
+.influencer-button {
+    width: 125px;
+    height: 50px;
+    border: 1px solid #F81DFB;
+    border-radius: 45px;
+}
+
+.influencer-button button {
+    width: 100%;
+    height: 100%;
+    border-radius: 42px;
+    background: transparent;
+}
+    
+.prof-pic {
+    position: relative;
+    top: 140px;
+    right: 310px;
+    width: 105px;
+    height: 105px;
+}
